@@ -1,18 +1,18 @@
 [
   {
-    "exam_date": "2026-12-08",
+    "exam_date": "2026-12-10",
     "sessions": [
       "AN",
       "FN"
     ],
-    "count": 30
+    "count": 64
   },
   {
-    "exam_date": "2026-12-09",
+    "exam_date": "2026-12-11",
     "sessions": [
       "AN",
       "FN"
     ],
-    "count": 33
+    "count": 74
   }
 ]
