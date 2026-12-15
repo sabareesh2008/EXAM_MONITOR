@@ -1,1873 +1,1823 @@
 {
-  "922521105055": [
+  "922521104063": [
     {
-      "register_number": "922521105055",
-      "exam_date": "2026-12-12",
+      "register_number": "922521104063",
+      "exam_date": "2026-12-15",
       "session": "FN",
-      "hall_number": "MB III A104",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "MA3303",
-      "subject_name": "PROBABILITY AND COMPLEX FUNCTIONS",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
       "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922521106109": [
+  "922521104069": [
     {
-      "register_number": "922521106109",
-      "exam_date": "2026-12-12",
+      "register_number": "922521104069",
+      "exam_date": "2026-12-15",
       "session": "FN",
-      "hall_number": "MB III A104",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "OMR351",
-      "subject_name": "MECHATRONICS",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
-    },
+    }
+  ],
+  "922521104176": [
     {
-      "register_number": "922521106109",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
+      "register_number": "922521104176",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "EC3451",
-      "subject_name": "LINEAR INTEGRATED CIRCUITS",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922521106084": [
+    {
+      "register_number": "922521106084",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "EC3353",
+      "subject_name": "ELECTRONIC DEVICES AND CIRCUITS",
       "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922521106302": [
-    {
-      "register_number": "922521106302",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "OMR351",
-      "subject_name": "MECHATRONICS",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     },
     {
-      "register_number": "922521106302",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
+      "register_number": "922521106084",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "EC3451",
-      "subject_name": "LINEAR INTEGRATED CIRCUITS",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
       "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922521205185": [
-    {
-      "register_number": "922521205185",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922521243301": [
-    {
-      "register_number": "922521243301",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III\nA104",
-      "seat_number": "Check Hall",
-      "subject_code": "CW3551",
-      "subject_name": "DATA AND INFORMATION SECURITY",
-      "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922521243301",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "AD3301",
-      "subject_name": "DATA EXPLORATION AND VISUALIZATION",
-      "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522104033": [
-    {
-      "register_number": "922522104033",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III\nA103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522104129": [
-    {
-      "register_number": "922522104129",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III\nA103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922522104129",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3391",
-      "subject_name": "OBJECT ORIENTED PROGRAMMING",
-      "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922522104129",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
-      "seat_number": "Check Hall",
-      "subject_code": "CB3491",
-      "subject_name": "CRYPTOGRAPHY AND CYBER SECURITY",
-      "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522105003": [
-    {
-      "register_number": "922522105003",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "MA3303",
-      "subject_name": "PROBABILITY AND COMPLEX FUNCTIONS",
-      "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522105041": [
-    {
-      "register_number": "922522105041",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "MA3303",
-      "subject_name": "PROBABILITY AND COMPLEX FUNCTIONS",
-      "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522106088": [
-    {
-      "register_number": "922522106088",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "OMR351",
-      "subject_name": "MECHATRONICS",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922522106088",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "EC3451",
-      "subject_name": "LINEAR INTEGRATED CIRCUITS",
-      "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922522106088",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "CEC331",
-      "subject_name": "",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922522106088",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
-      "seat_number": "Check Hall",
-      "subject_code": "EC3352",
-      "subject_name": "DIGITAL SYSTEMS DESIGN",
-      "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522118020": [
-    {
-      "register_number": "922522118020",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522205007": [
-    {
-      "register_number": "922522205007",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522205031": [
-    {
-      "register_number": "922522205031",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522205037": [
-    {
-      "register_number": "922522205037",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522205052": [
-    {
-      "register_number": "922522205052",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522205106": [
-    {
-      "register_number": "922522205106",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522205142": [
-    {
-      "register_number": "922522205142",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "CS3251",
-      "subject_name": "PROGRAMMING IN C",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522243064": [
-    {
-      "register_number": "922522243064",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "AD3251",
-      "subject_name": "DATA STRUCTURES DESIGN",
-      "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522243080": [
-    {
-      "register_number": "922522243080",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "AD3251",
-      "subject_name": "DATA STRUCTURES DESIGN",
-      "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922522243080",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "AD3301",
-      "subject_name": "DATA EXPLORATION AND VISUALIZATION",
-      "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104085": [
-    {
-      "register_number": "922523104085",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104114": [
-    {
-      "register_number": "922523104114",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104118": [
-    {
-      "register_number": "922523104118",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104139": [
-    {
-      "register_number": "922523104139",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104141": [
-    {
-      "register_number": "922523104141",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523104141",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104143": [
-    {
-      "register_number": "922523104143",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104161": [
-    {
-      "register_number": "922523104161",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523106022": [
-    {
-      "register_number": "922523106022",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECE018",
-      "subject_name": "RFID SYSTEM DESIGN AND TESTING",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523106023": [
-    {
-      "register_number": "922523106023",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECE018",
-      "subject_name": "RFID SYSTEM DESIGN AND TESTING",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523106023",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523106044": [
-    {
-      "register_number": "922523106044",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECE018",
-      "subject_name": "RFID SYSTEM DESIGN AND TESTING",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523106044",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523106092": [
-    {
-      "register_number": "922523106092",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECE018",
-      "subject_name": "RFID SYSTEM DESIGN AND TESTING",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523106092",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523106101": [
-    {
-      "register_number": "922523106101",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECE018",
-      "subject_name": "RFID SYSTEM DESIGN AND TESTING",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523106101",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523106229": [
-    {
-      "register_number": "922523106229",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECE018",
-      "subject_name": "RFID SYSTEM DESIGN AND TESTING",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523106229",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523121011": [
-    {
-      "register_number": "922523121011",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23BME031",
-      "subject_name": "COMMUNICATION SYSTEMS",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523121026": [
-    {
-      "register_number": "922523121026",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23BME031",
-      "subject_name": "COMMUNICATION SYSTEMS",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523121026",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523121039": [
-    {
-      "register_number": "922523121039",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23BME031",
-      "subject_name": "COMMUNICATION SYSTEMS",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523121039",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523121052": [
-    {
-      "register_number": "922523121052",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23BME031",
-      "subject_name": "COMMUNICATION SYSTEMS",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523121052",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523148004": [
-    {
-      "register_number": "922523148004",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523148004",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523148010": [
-    {
-      "register_number": "922523148010",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523148010",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523148013": [
-    {
-      "register_number": "922523148013",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523243067": [
-    {
-      "register_number": "922523243067",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523243086": [
-    {
-      "register_number": "922523243086",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523243095": [
-    {
-      "register_number": "922523243095",
-      "exam_date": "2026-12-12",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23CSE037",
-      "subject_name": "DIGITAL MARKETING",
-      "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-FN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922521106135": [
     {
       "register_number": "922521106135",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "EC3451",
-      "subject_name": "LINEAR INTEGRATED CIRCUITS",
-      "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922521106135",
-      "exam_date": "2026-12-14",
+      "exam_date": "2026-12-15",
       "session": "FN",
-      "hall_number": "MB III A104",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "CEC331",
-      "subject_name": "",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "EC3353",
+      "subject_name": "ELECTRONIC DEVICES AND CIRCUITS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922521106308": [
+  "922521106302": [
     {
-      "register_number": "922521106308",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
+      "register_number": "922521106302",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "EC3451",
-      "subject_name": "LINEAR INTEGRATED CIRCUITS",
+      "subject_code": "EC3353",
+      "subject_name": "ELECTRONIC DEVICES AND CIRCUITS",
       "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922521205027": [
+    {
+      "register_number": "922521205027",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922521205127": [
+    {
+      "register_number": "922521205127",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922521205169": [
+    {
+      "register_number": "922521205169",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     },
     {
-      "register_number": "922521106308",
-      "exam_date": "2026-12-14",
+      "register_number": "922521205169",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A104",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "CEC331",
-      "subject_name": "",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922521243301": [
+    {
+      "register_number": "922521243301",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 7,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922522104007": [
     {
       "register_number": "922522104007",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "CS3391",
-      "subject_name": "OBJECT ORIENTED PROGRAMMING",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
       "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     },
     {
       "register_number": "922522104007",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "CB3491",
-      "subject_name": "CRYPTOGRAPHY AND CYBER SECURITY",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
       "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522104113": [
+    {
+      "register_number": "922522104113",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522104113",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522104123": [
+    {
+      "register_number": "922522104123",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522104123",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522104129": [
+    {
+      "register_number": "922522104129",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522104129",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522104149": [
+    {
+      "register_number": "922522104149",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522104149",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922522106037": [
     {
       "register_number": "922522106037",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "EC3451",
-      "subject_name": "LINEAR INTEGRATED CIRCUITS",
+      "subject_code": "EC3353",
+      "subject_name": "ELECTRONIC DEVICES AND CIRCUITS",
       "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922522114005": [
+  "922522106069": [
     {
-      "register_number": "922522114005",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
+      "register_number": "922522106069",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "OCS351",
-      "subject_name": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING FUNDAMENTALS",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522114045": [
-    {
-      "register_number": "922522114045",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "OCS351",
-      "subject_name": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING FUNDAMENTALS",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
+      "subject_code": "EC3353",
+      "subject_name": "ELECTRONIC DEVICES AND CIRCUITS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     },
     {
-      "register_number": "922522114045",
-      "exam_date": "2026-12-14",
+      "register_number": "922522106069",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A104",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "CME388",
-      "subject_name": "INDUSTRIAL SAFETY",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
       "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523103011": [
+  "922522106088": [
     {
-      "register_number": "922523103011",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
+      "register_number": "922522106088",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23CEE038",
-      "subject_name": "ENVIRONMENTAL IMPACT ASSESSMENT",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
+      "subject_code": "EC3353",
+      "subject_name": "ELECTRONIC DEVICES AND CIRCUITS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522106088",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "CBM370",
+      "subject_name": "WEARABLE DEVICES",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522106088",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522106088",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "EC3492",
+      "subject_name": "DIGITAL SIGNAL PROCESSING",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522106148": [
+    {
+      "register_number": "922522106148",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "EC3353",
+      "subject_name": "ELECTRONIC DEVICES AND CIRCUITS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522106148",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522205031": [
+    {
+      "register_number": "922522205031",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522205031",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522205037": [
+    {
+      "register_number": "922522205037",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522205037",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522205106": [
+    {
+      "register_number": "922522205106",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522205106",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522205142": [
+    {
+      "register_number": "922522205142",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522205142",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522205179": [
+    {
+      "register_number": "922522205179",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522243064": [
+    {
+      "register_number": "922522243064",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 7,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522243064",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 10,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522244016": [
+    {
+      "register_number": "922522244016",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522244016",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 11,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522244021": [
+    {
+      "register_number": "922522244021",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922522244021",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 11,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522244049": [
+    {
+      "register_number": "922522244049",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522244053": [
+    {
+      "register_number": "922522244053",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3354",
+      "subject_name": "DISCRETE MATHEMATICS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922523103012": [
     {
       "register_number": "922523103012",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23CEE038",
-      "subject_name": "ENVIRONMENTAL IMPACT ASSESSMENT",
+      "subject_code": "23CET404",
+      "subject_name": "SOIL MECHANICS",
       "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     },
     {
       "register_number": "922523103012",
-      "exam_date": "2026-12-14",
+      "exam_date": "2026-12-15",
       "session": "AN",
       "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23CET601",
-      "subject_name": "DESIGN OF STEEL STRUCTURAL ELEMENTS",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
       "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523105030": [
+  "922523105021": [
     {
-      "register_number": "922523105030",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
+      "register_number": "922523105021",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23EEE004",
-      "subject_name": "HVDC AND FACTS",
+      "subject_code": "23EEE014",
+      "subject_name": "POWER ELECTRONICS FOR RENEWABLE ENERGY SYSTEMS",
       "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922523105021",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
+      "page": 3,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922523105044": [
     {
       "register_number": "922523105044",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23EEE004",
-      "subject_name": "HVDC AND FACTS",
+      "subject_code": "23EEE014",
+      "subject_name": "POWER ELECTRONICS FOR RENEWABLE ENERGY SYSTEMS",
       "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     },
     {
       "register_number": "922523105044",
-      "exam_date": "2026-12-14",
+      "exam_date": "2026-12-15",
       "session": "AN",
       "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23EET601",
-      "subject_name": "PROTECTION AND SWITCHGEAR",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
       "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523105058": [
-    {
-      "register_number": "922523105058",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23EEE004",
-      "subject_name": "HVDC AND FACTS",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523114003": [
-    {
-      "register_number": "922523114003",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23MEE061",
-      "subject_name": "DESIGN OF TRANSMISSION SYSTEM",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523114004": [
-    {
-      "register_number": "922523114004",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23MEE061",
-      "subject_name": "DESIGN OF TRANSMISSION SYSTEM",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523114008": [
-    {
-      "register_number": "922523114008",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23MEE061",
-      "subject_name": "DESIGN OF TRANSMISSION SYSTEM",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523114008",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
-      "seat_number": "Check Hall",
-      "subject_code": "23MET601",
-      "subject_name": "METROLOGY AND MEASUREMENTS",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523114034": [
-    {
-      "register_number": "922523114034",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23MEE061",
-      "subject_name": "DESIGN OF TRANSMISSION SYSTEM",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523114041": [
-    {
-      "register_number": "922523114041",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23MEE061",
-      "subject_name": "DESIGN OF TRANSMISSION SYSTEM",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523114048": [
-    {
-      "register_number": "922523114048",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23MEE061",
-      "subject_name": "DESIGN OF TRANSMISSION SYSTEM",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523114048",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
-      "seat_number": "Check Hall",
-      "subject_code": "23MET601",
-      "subject_name": "METROLOGY AND MEASUREMENTS",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523114050": [
-    {
-      "register_number": "922523114050",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23MEE061",
-      "subject_name": "DESIGN OF TRANSMISSION SYSTEM",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523114056": [
-    {
-      "register_number": "922523114056",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "23MEE061",
-      "subject_name": "DESIGN OF TRANSMISSION SYSTEM",
-      "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523121021": [
-    {
-      "register_number": "922523121021",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23BMT401",
-      "subject_name": "BIOMEDICAL INSTRUMENTATION",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523121021",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523214006": [
-    {
-      "register_number": "922523214006",
-      "exam_date": "2026-12-12",
-      "session": "AN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23BTE028",
-      "subject_name": "COMPUTER-AIDED DRUG DESIGN",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/12.12.26-AN-HALL.pdf",
-      "seating_image": ""
-    },
-    {
-      "register_number": "922523214006",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
-      "seat_number": "Check Hall",
-      "subject_code": "23BTT601",
-      "subject_name": "BIOINFORMATICS",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522103015": [
-    {
-      "register_number": "922522103015",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "CCE331",
-      "subject_name": "AIR AND NOISE POLLUTION CONTROL ENGINEERING",
-      "page": 1,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922522106136": [
-    {
-      "register_number": "922522106136",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A104",
-      "seat_number": "Check Hall",
-      "subject_code": "CEC331",
-      "subject_name": "",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104012": [
-    {
-      "register_number": "922523104012",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104027": [
-    {
-      "register_number": "922523104027",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523104049": [
-    {
-      "register_number": "922523104049",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922523106013": [
     {
       "register_number": "922523106013",
-      "exam_date": "2026-12-14",
+      "exam_date": "2026-12-15",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "23ECE045",
+      "subject_name": "",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523106023": [
+    {
+      "register_number": "922523106023",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "23ECE045",
+      "subject_name": "",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523106044": [
+    {
+      "register_number": "922523106044",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "23ECE045",
+      "subject_name": "",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922523106044",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922523106080": [
     {
       "register_number": "922523106080",
-      "exam_date": "2026-12-14",
+      "exam_date": "2026-12-15",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523106087": [
-    {
-      "register_number": "922523106087",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523106097": [
-    {
-      "register_number": "922523106097",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A103",
-      "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "23ECE045",
+      "subject_name": "",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922523106115": [
     {
       "register_number": "922523106115",
-      "exam_date": "2026-12-14",
+      "exam_date": "2026-12-15",
       "session": "FN",
-      "hall_number": "MB III A104",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "23ECE045",
+      "subject_name": "",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523106176": [
+  "922523106121": [
     {
-      "register_number": "922523106176",
-      "exam_date": "2026-12-14",
+      "register_number": "922523106121",
+      "exam_date": "2026-12-15",
       "session": "FN",
-      "hall_number": "MB III A104",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "23ECE045",
+      "subject_name": "",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523106201": [
+  "922523114003": [
     {
-      "register_number": "922523106201",
-      "exam_date": "2026-12-14",
+      "register_number": "922523114003",
+      "exam_date": "2026-12-15",
       "session": "FN",
-      "hall_number": "MB III A104",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "23ECT601",
-      "subject_name": "EMBEDDED SYSTEMS AND IOT DESIGN",
-      "page": 3,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523118009": [
-    {
-      "register_number": "922523118009",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
+      "subject_code": "23MEE069",
+      "subject_name": "SURFACE ENGINEERING",
       "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922523114003",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523121002": [
+  "922523114004": [
     {
-      "register_number": "922523121002",
-      "exam_date": "2026-12-14",
+      "register_number": "922523114004",
+      "exam_date": "2026-12-15",
       "session": "FN",
-      "hall_number": "MB III A102",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
+      "subject_code": "23MEE069",
+      "subject_name": "SURFACE ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523114005": [
+    {
+      "register_number": "922523114005",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "23MEE069",
+      "subject_name": "SURFACE ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523114008": [
+    {
+      "register_number": "922523114008",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "23MEE069",
+      "subject_name": "SURFACE ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922523114008",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523114031": [
+    {
+      "register_number": "922523114031",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "23MEE069",
+      "subject_name": "SURFACE ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523114039": [
+    {
+      "register_number": "922523114039",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "23MEE069",
+      "subject_name": "SURFACE ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523114048": [
+    {
+      "register_number": "922523114048",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "23MEE069",
+      "subject_name": "SURFACE ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922523114048",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523114050": [
+    {
+      "register_number": "922523114050",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "23MEE069",
+      "subject_name": "SURFACE ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523114056": [
+    {
+      "register_number": "922523114056",
+      "exam_date": "2026-12-15",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "23MEE069",
+      "subject_name": "SURFACE ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520105303": [
+    {
+      "register_number": "922520105303",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "EE8702",
+      "subject_name": "POWER SYSTEM OPERATION AND CONTROL",
+      "page": 3,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    },
+    {
+      "register_number": "922520105303",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
+      "seat_number": "Check Hall",
+      "subject_code": "EE8703",
+      "subject_name": "RENEWABLE ENERGY SYSTEMS",
+      "page": 3,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922521106308": [
+    {
+      "register_number": "922521106308",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "CBM370",
+      "subject_name": "WEARABLE DEVICES",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522114051": [
+    {
+      "register_number": "922522114051",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "ME3491",
+      "subject_name": "THEORY OF MACHINES",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522121013": [
+    {
+      "register_number": "922522121013",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "CBM337",
+      "subject_name": "BIOMATERIALS",
       "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523121008": [
+  "922523104049": [
     {
-      "register_number": "922523121008",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
+      "register_number": "922523104049",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523121013": [
+  "922523114034": [
     {
-      "register_number": "922523121013",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
+      "register_number": "922523114034",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523121025": [
+  "922523114057": [
     {
-      "register_number": "922523121025",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
+      "register_number": "922523114057",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523121028": [
-    {
-      "register_number": "922523121028",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523121046": [
-    {
-      "register_number": "922523121046",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523121053": [
-    {
-      "register_number": "922523121053",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523121061": [
-    {
-      "register_number": "922523121061",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23BMT602",
-      "subject_name": "MEDICAL IMAGE PROCESSING",
-      "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
-      "seating_image": ""
-    }
-  ],
-  "922523148035": [
-    {
-      "register_number": "922523148035",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A102",
-      "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 7,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "23GET401",
+      "subject_name": "ENVIRONMENTAL SCIENCE AND ENGINEERING",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922523203001": [
     {
       "register_number": "922523203001",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A104",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23CHT601",
-      "subject_name": "CHEMICAL REACTION ENGINEERING I",
+      "subject_code": "23CHT602",
+      "subject_name": "PROCESS DYNAMICS AND CONTROL",
+      "page": 7,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523214006": [
+    {
+      "register_number": "922523214006",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "23BTE022",
+      "subject_name": "ANIMAL CELL CULTURE TECHNOLOGY",
       "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523203014": [
+  "922523214009": [
     {
-      "register_number": "922523203014",
-      "exam_date": "2026-12-14",
-      "session": "FN",
-      "hall_number": "MB III A104",
+      "register_number": "922523214009",
+      "exam_date": "2026-12-15",
+      "session": "AN",
+      "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23CHT601",
-      "subject_name": "CHEMICAL REACTION ENGINEERING I",
+      "subject_code": "23BTE022",
+      "subject_name": "ANIMAL CELL CULTURE TECHNOLOGY",
       "page": 8,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/15.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205020": [
+  "922520103008": [
     {
-      "register_number": "922523205020",
-      "exam_date": "2026-12-14",
+      "register_number": "922520103008",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A102",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "CE8501",
+      "subject_name": "DESIGN OF REINFORCED CEMENT CONCRETE ELEMENTS",
+      "page": 1,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205021": [
+  "922520106004": [
     {
-      "register_number": "922523205021",
-      "exam_date": "2026-12-14",
+      "register_number": "922520106004",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A102",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "EC8453",
+      "subject_name": "LINEAR INTEGRATED CIRCUITS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205034": [
+  "922520114058": [
     {
-      "register_number": "922523205034",
-      "exam_date": "2026-12-14",
+      "register_number": "922520114058",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A102",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "ME8791",
+      "subject_name": "MECHATRONICS",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205052": [
+  "922520203005": [
     {
-      "register_number": "922523205052",
-      "exam_date": "2026-12-14",
+      "register_number": "922520203005",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A102",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "CH8701",
+      "subject_name": "PROCESS EQUIPMENT DESIGN",
+      "page": 7,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205073": [
+  "922520203303": [
     {
-      "register_number": "922523205073",
-      "exam_date": "2026-12-14",
+      "register_number": "922520203303",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A102",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "CH8701",
+      "subject_name": "PROCESS EQUIPMENT DESIGN",
+      "page": 7,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205096": [
+  "922521106097": [
     {
-      "register_number": "922523205096",
-      "exam_date": "2026-12-14",
+      "register_number": "922521106097",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205099": [
+  "922522104010": [
     {
-      "register_number": "922523205099",
-      "exam_date": "2026-12-14",
+      "register_number": "922522104010",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205132": [
+  "922522104027": [
     {
-      "register_number": "922523205132",
-      "exam_date": "2026-12-14",
+      "register_number": "922522104027",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205169": [
+  "922522104093": [
     {
-      "register_number": "922523205169",
-      "exam_date": "2026-12-14",
+      "register_number": "922522104093",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205170": [
+  "922522104106": [
     {
-      "register_number": "922523205170",
-      "exam_date": "2026-12-14",
+      "register_number": "922522104106",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205175": [
+  "922522104109": [
     {
-      "register_number": "922523205175",
-      "exam_date": "2026-12-14",
+      "register_number": "922522104109",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523205188": [
+  "922522104110": [
     {
-      "register_number": "922523205188",
-      "exam_date": "2026-12-14",
+      "register_number": "922522104110",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 9,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523244028": [
+  "922522104146": [
     {
-      "register_number": "922523244028",
-      "exam_date": "2026-12-14",
+      "register_number": "922522104146",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A103",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 10,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523244057": [
+  "922522104148": [
     {
-      "register_number": "922523244057",
-      "exam_date": "2026-12-14",
+      "register_number": "922522104148",
+      "exam_date": "2026-12-16",
       "session": "FN",
-      "hall_number": "MB III A104",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "23CST601",
-      "subject_name": "OBJECT ORIENTED SOFTWARE ENGINEERING",
-      "page": 10,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-FN-HALL.pdf",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922522104167": [
     {
       "register_number": "922522104167",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "CS3501",
-      "subject_name": "COMPILER DESIGN",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
       "page": 2,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922522106177": [
+  "922522105041": [
     {
-      "register_number": "922522106177",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
+      "register_number": "922522105041",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
       "seat_number": "Check Hall",
-      "subject_code": "EC3352",
-      "subject_name": "DIGITAL SYSTEMS DESIGN",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 3,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522106056": [
+    {
+      "register_number": "922522106056",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A01",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
       "page": 4,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522106071": [
+    {
+      "register_number": "922522106071",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522106075": [
+    {
+      "register_number": "922522106075",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522106092": [
+    {
+      "register_number": "922522106092",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522106142": [
+    {
+      "register_number": "922522106142",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522106155": [
+    {
+      "register_number": "922522106155",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522114021": [
+    {
+      "register_number": "922522114021",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922522114022": [
     {
       "register_number": "922522114022",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "PH3251",
-      "subject_name": "MATERIALS SCIENCE",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
       "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922522114053": [
+  "922522114055": [
     {
-      "register_number": "922522114053",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
+      "register_number": "922522114055",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "PH3251",
-      "subject_name": "MATERIALS SCIENCE",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
       "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922522114061": [
     {
       "register_number": "922522114061",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "PH3251",
-      "subject_name": "MATERIALS SCIENCE",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
       "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
   "922522114065": [
     {
       "register_number": "922522114065",
-      "exam_date": "2026-12-14",
-      "session": "AN",
-      "hall_number": "MB III A03",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
       "seat_number": "Check Hall",
-      "subject_code": "PH3251",
-      "subject_name": "MATERIALS SCIENCE",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
       "page": 5,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
       "seating_image": ""
     }
   ],
-  "922523214046": [
+  "922522121022": [
     {
-      "register_number": "922523214046",
-      "exam_date": "2026-12-14",
+      "register_number": "922522121022",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522121031": [
+    {
+      "register_number": "922522121031",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 6,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522205007": [
+    {
+      "register_number": "922522205007",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A02",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522205125": [
+    {
+      "register_number": "922522205125",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522205145": [
+    {
+      "register_number": "922522205145",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522214018": [
+    {
+      "register_number": "922522214018",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 9,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522214027": [
+    {
+      "register_number": "922522214027",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 9,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522243012": [
+    {
+      "register_number": "922522243012",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 10,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522243054": [
+    {
+      "register_number": "922522243054",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 10,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522243080": [
+    {
+      "register_number": "922522243080",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 10,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522243096": [
+    {
+      "register_number": "922522243096",
+      "exam_date": "2026-12-16",
+      "session": "FN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA3151",
+      "subject_name": "MATRICES AND CALCULUS",
+      "page": 10,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-FN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520104075": [
+    {
+      "register_number": "922520104075",
+      "exam_date": "2026-12-16",
       "session": "AN",
       "hall_number": "MB III A03",
       "seat_number": "Check Hall",
-      "subject_code": "23BTT601",
-      "subject_name": "BIOINFORMATICS",
+      "subject_code": "MA8551",
+      "subject_name": "ALGEBRA AND NUMBER THEORY",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520104086": [
+    {
+      "register_number": "922520104086",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA8551",
+      "subject_name": "ALGEBRA AND NUMBER THEORY",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520104091": [
+    {
+      "register_number": "922520104091",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA8551",
+      "subject_name": "ALGEBRA AND NUMBER THEORY",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520104141": [
+    {
+      "register_number": "922520104141",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA8551",
+      "subject_name": "ALGEBRA AND NUMBER THEORY",
+      "page": 2,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520105002": [
+    {
+      "register_number": "922520105002",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "GE8071",
+      "subject_name": "DISASTER MANAGEMENT",
+      "page": 3,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520105003": [
+    {
+      "register_number": "922520105003",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "EE8010",
+      "subject_name": "POWER SYSTEMS TRANSIENTS",
+      "page": 3,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520114035": [
+    {
+      "register_number": "922520114035",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "IE8693",
+      "subject_name": "PRODUCTION PLANNING AND CONTROL",
+      "page": 5,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520203035": [
+    {
+      "register_number": "922520203035",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA8491",
+      "subject_name": "NUMERICAL METHODS",
       "page": 6,
-      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/14.12.26-AN-HALL-.pdf",
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922520205133": [
+    {
+      "register_number": "922520205133",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "MA8551",
+      "subject_name": "ALGEBRA AND NUMBER THEORY",
+      "page": 7,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522106177": [
+    {
+      "register_number": "922522106177",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "EC3492",
+      "subject_name": "DIGITAL SIGNAL PROCESSING",
+      "page": 4,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922522214038": [
+    {
+      "register_number": "922522214038",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "BE3252",
+      "subject_name": "BASIC ELECTRICAL, ELECTRONICS AND INSTRUMENTATION ENGINEERING",
+      "page": 8,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
+      "seating_image": ""
+    }
+  ],
+  "922523103501": [
+    {
+      "register_number": "922523103501",
+      "exam_date": "2026-12-16",
+      "session": "AN",
+      "hall_number": "MB III A03",
+      "seat_number": "Check Hall",
+      "subject_code": "BE3252",
+      "subject_name": "BASIC ELECTRICAL, ELECTRONICS AND INSTRUMENTATION ENGINEERING",
+      "page": 1,
+      "source_url": "https://vsbec.edu.in/wp-content/uploads/2026/12/16.12.26-AN-HALL.pdf",
       "seating_image": ""
     }
   ]
