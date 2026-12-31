@@ -1,13 +1,5 @@
 [
   {
-    "exam_date": "2026-12-30",
-    "sessions": [
-      "AN",
-      "FN"
-    ],
-    "count": 1842
-  },
-  {
     "exam_date": "2026-12-31",
     "sessions": [
       "AN",
